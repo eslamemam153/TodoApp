@@ -1,6 +1,6 @@
 # Todo App
 
-A small console to-do app built with C# and .NET, from Session 4 of the
+A small console to-do app built with C# and .NET,
 GDG on Campus Canadian International College Backend Track:
 OOP Basics, Errors & Files.
 
