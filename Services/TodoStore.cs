@@ -1,6 +1,7 @@
 using System.Text.Json;
+using TodoApp.Models;
 
-namespace TodoApp;
+namespace TodoApp.Services;
 
 /// <summary>
 /// Saves and loads to-do items as JSON in a file.

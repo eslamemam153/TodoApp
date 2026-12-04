@@ -1,4 +1,5 @@
-using TodoApp;
+using TodoApp.Models;
+using TodoApp.Services;
 
 var store = new TodoStore("todo.json");
 var list = new TodoList(store);
@@ -21,6 +22,8 @@ while (true)
 
     string? choice = Console.ReadLine();
 
+    // int.TryParse is the safe way to read a number: "abc" just
+    // returns false instead of throwing, like try / catch in Session 4.
     if (choice == "4")
     {
         Console.WriteLine("Goodbye! Your todos are saved.");

@@ -1,4 +1,4 @@
-namespace TodoApp;
+namespace TodoApp.Models;
 
 /// <summary>
 /// How urgent a to-do item is. Bonus from Lab 2 in Session 4.

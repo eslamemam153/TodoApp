@@ -15,13 +15,20 @@ OOP Basics, Errors & Files.
 
 ## How it works
 
-| File | What it does |
-| --- | --- |
-| `Program.cs` | The menu. It only talks to `TodoList`. |
-| `TodoItem.cs` | One to-do: `Title`, `IsDone`, `Priority`, and `MarkDone()`. |
-| `TodoList.cs` | The list itself (kept `private`), with `Add`, `Complete`, `Remove` and `Show`. |
-| `TodoStore.cs` | Saves / loads the list as JSON in `todo.json`, with `try / catch` around all file code. |
-| `Priority.cs` | `Low`, `Medium`, `High`. |
+## Project structure
+
+```text
+├── README.md
+├── .gitignore
+├── TodoApp.csproj
+├── Program.cs          # the menu — only talks to TodoList
+├── todo.json           # saved todos (created on first run)
+├── Models/
+│   └── TodoItem.cs     # one to-do: Title, IsDone, Priority, MarkDone()
+└── Services/
+    ├── TodoList.cs     # the list itself (private), Add / Complete / Remove / Show
+    └── TodoStore.cs    # saves / loads JSON in todo.json, with try / catch
+```
 
 No extra packages are needed — JSON support (`System.Text.Json`)
 is built into .NET.

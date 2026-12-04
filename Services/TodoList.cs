@@ -1,4 +1,6 @@
-namespace TodoApp;
+using TodoApp.Models;
+
+namespace TodoApp.Services;
 
 /// <summary>
 /// A list of to-do items. The list itself is private (encapsulation),
